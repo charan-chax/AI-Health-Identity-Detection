@@ -1,0 +1,97 @@
+
+/* MAIN APPLICATION */
+.stApp {
+    background: #0b1120;
+    color: #f1f5f9;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* MAIN CONTENT */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    max-width: 1400px;
+}
+
+/* SIDEBAR */
+section[data-testid="stSidebar"] {
+    background: #111c32;
+    border-right: 1px solid #263550;
+}
+
+section[data-testid="stSidebar"] h1,
+section[data-testid="stSidebar"] p {
+    color: #f1f5f9;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #f8fafc !important;
+    font-weight: 700 !important;
+}
+
+/* METRIC CARDS */
+div[data-testid="stMetric"] {
+    background: #172640;
+    border: 1px solid #2b4163;
+    padding: 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #a9bad3;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #60a5fa;
+    font-weight: 700;
+}
+
+/* BUTTONS */
+.stButton > button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.stButton > button:hover {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+}
+
+/* INPUT FIELDS */
+.stTextInput input,
+.stNumberInput input,
+.stTextArea textarea {
+    background: #172640;
+    color: white;
+    border-radius: 8px;
+}
+
+/* DATA TABLE */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #2b4163;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* ALERTS AND CONTAINERS */
+div[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    border-radius: 14px;
+    border-color: #2b4163;
+}
+
+/* DIVIDERS */
+hr {
+    border-color: #263550;
+}
